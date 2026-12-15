@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-15T11:23:21.537543+00:00",
+  "generated_at": "2026-12-15T15:25:10.448877+00:00",
   "prices": {
     "SPY": {
-      "price": 697.4299926757812,
-      "changePercent": -1.114433154650295
+      "price": 696.8900146484375,
+      "changePercent": -0.07742397559818925
     },
     "QQQ": {
-      "price": 631.7999877929688,
-      "changePercent": -1.3690961848001624
+      "price": 634.6749877929688,
+      "changePercent": 0.4550490749521973
     },
     "XLK": {
-      "price": 153.19000244140625,
-      "changePercent": -1.8453288573438702
+      "price": 153.67799377441406,
+      "changePercent": 0.3185529899018473
     },
     "XLF": {
-      "price": 53.65999984741211,
-      "changePercent": -1.196835775074329
+      "price": 53.209999084472656,
+      "changePercent": -0.8386149165469212
     },
     "XLE": {
-      "price": 58.279998779296875,
-      "changePercent": -0.9180566445580249
+      "price": 57.94499969482422,
+      "changePercent": -0.5748096971334526
     },
     "^GSPC": {
-      "price": 6984.580078125,
-      "changePercent": -1.1546544259772094
+      "price": 6976.7099609375,
+      "changePercent": -0.11267845882601323
     },
     "^NDX": {
-      "price": 25951.630859375,
-      "changePercent": -1.3727846104182553
+      "price": 26062.03515625,
+      "changePercent": 0.42542334804795734
     },
     "^DJI": {
-      "price": 48499.55078125,
-      "changePercent": -1.0089589475981255
+      "price": 48215.26171875,
+      "changePercent": -0.5861684446980622
     },
     "^N225": {
-      "price": 58198.2109375,
-      "changePercent": -0.827059005759905
+      "price": 58683.55859375,
+      "changePercent": null
     },
     "^HSI": {
       "price": 22126.359375,
       "changePercent": -0.922471612070239
     },
     "^STOXX50E": {
-      "price": 6036.16015625,
-      "changePercent": -0.6417906836950317
+      "price": 6015.02978515625,
+      "changePercent": -0.9896071398058192
     },
     "^GDAXI": {
-      "price": 25220.26953125,
-      "changePercent": -0.5444003370442085
+      "price": 25140.310546875,
+      "changePercent": -0.8597169013498712
     },
     "^VIX": {
-      "price": 23.860000610351562,
-      "changePercent": -3.047541574153931
+      "price": 24.799999237060547,
+      "changePercent": 0.7720382852370444
     },
     "^VVIX": {
-      "price": 105.08999633789062,
-      "changePercent": -1.0917681525735294
+      "price": 104.30999755859375,
+      "changePercent": -0.7422198177540932
     },
     "DX-Y.NYB": {
-      "price": 105.97000122070312,
-      "changePercent": 0.047208320073850694
+      "price": 105.8949966430664,
+      "changePercent": -0.023604160036925347
     },
     "ES=F": {
-      "price": 7086.5,
-      "changePercent": 1.355168591554332
+      "price": 7018.75,
+      "changePercent": 0.38616941395215787
     },
     "NQ=F": {
-      "price": 26389.25,
-      "changePercent": 1.5469124282099875
+      "price": 26209.0,
+      "changePercent": 0.8533030620785192
     },
     "YM=F": {
-      "price": 49143.0,
-      "changePercent": 1.2047448412208082
+      "price": 48537.0,
+      "changePercent": -0.04324725071049055
     },
     "NKD=F": {
-      "price": 58255.0,
-      "changePercent": -0.11145404663923182
+      "price": 58180.0,
+      "changePercent": -0.24005486968449932
     },
     "6E=F": {
-      "price": 1.0783499479293823,
-      "changePercent": 0.33028781035119936
+      "price": 1.0793499946594238,
+      "changePercent": 0.42333272257243615
     },
     "ZN=F": {
-      "price": 106.921875,
-      "changePercent": -0.08760402978537013
+      "price": 107.015625,
+      "changePercent": 0.0
     },
     "GC=F": {
-      "price": 3721.39990234375,
-      "changePercent": 0.8618767304266994
+      "price": 3717.0,
+      "changePercent": 0.7426252606930296
     },
     "CL=F": {
-      "price": 76.91999816894531,
-      "changePercent": -0.7739918731985126
+      "price": 76.4800033569336,
+      "changePercent": -1.3415806645624155
     },
     "BTC=F": {
-      "price": 45420.0,
-      "changePercent": -2.3750671681891458
+      "price": 44700.0,
+      "changePercent": -3.922622246104245
     }
   },
   "treasury_rates": {
@@ -157,8 +157,8 @@
   },
   "fred_indicators": {
     "ppi": {
-      "value": 160.254,
-      "date": "2026-10-01"
+      "value": 159.731,
+      "date": "2026-11-01"
     },
     "average_hourly_earnings": {
       "value": 38.1,
