@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:20:42.734160+00:00",
+  "generated_at": "2026-12-15T11:23:21.537543+00:00",
   "prices": {
     "SPY": {
       "price": 697.4299926757812,
@@ -42,60 +42,60 @@
       "changePercent": -0.922471612070239
     },
     "^STOXX50E": {
-      "price": 6038.31982421875,
-      "changePercent": -0.6062414708613398
+      "price": 6036.16015625,
+      "changePercent": -0.6417906836950317
     },
     "^GDAXI": {
-      "price": 25223.94921875,
-      "changePercent": -0.5298895671877912
+      "price": 25220.26953125,
+      "changePercent": -0.5444003370442085
     },
     "^VIX": {
-      "price": 23.81999969482422,
-      "changePercent": -3.210080844918997
+      "price": 23.860000610351562,
+      "changePercent": -3.047541574153931
     },
     "^VVIX": {
       "price": 105.08999633789062,
       "changePercent": -1.0917681525735294
     },
     "DX-Y.NYB": {
-      "price": 105.95899963378906,
-      "changePercent": 0.03682162530020213
+      "price": 105.97000122070312,
+      "changePercent": 0.047208320073850694
     },
     "ES=F": {
-      "price": 7087.5,
-      "changePercent": 1.3694711624414488
+      "price": 7086.5,
+      "changePercent": 1.355168591554332
     },
     "NQ=F": {
-      "price": 26391.0,
-      "changePercent": 1.553646499725827
+      "price": 26389.25,
+      "changePercent": 1.5469124282099875
     },
     "YM=F": {
-      "price": 49154.0,
-      "changePercent": 1.2273981630215414
+      "price": 49143.0,
+      "changePercent": 1.2047448412208082
     },
     "NKD=F": {
-      "price": 58290.0,
-      "changePercent": -0.051440329218107
+      "price": 58255.0,
+      "changePercent": -0.11145404663923182
     },
     "6E=F": {
-      "price": 1.0784499645233154,
-      "changePercent": 0.33959341070328153
+      "price": 1.0783499479293823,
+      "changePercent": 0.33028781035119936
     },
     "ZN=F": {
-      "price": 106.90625,
-      "changePercent": -0.10220470141626514
+      "price": 106.921875,
+      "changePercent": -0.08760402978537013
     },
     "GC=F": {
-      "price": 3722.699951171875,
-      "changePercent": 0.8971122246188975
+      "price": 3721.39990234375,
+      "changePercent": 0.8618767304266994
     },
     "CL=F": {
-      "price": 76.95999908447266,
-      "changePercent": -0.7223911027398602
+      "price": 76.91999816894531,
+      "changePercent": -0.7739918731985126
     },
     "BTC=F": {
-      "price": 45415.0,
-      "changePercent": -2.385814078452445
+      "price": 45420.0,
+      "changePercent": -2.3750671681891458
     }
   },
   "treasury_rates": {
