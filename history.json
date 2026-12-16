@@ -20983,5 +20983,201 @@
       "spread_2s10s_bps": 14,
       "real_10y_rate": 2.78
     }
+  },
+  {
+    "timestamp": "2026-12-16T06:27:54.842255+00:00",
+    "prices": {
+      "SPY": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "QQQ": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "XLK": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "XLF": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "XLE": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "^GSPC": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "^NDX": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "^DJI": {
+        "price": NaN,
+        "changePercent": NaN
+      },
+      "^N225": {
+        "price": 57998.58984375,
+        "changePercent": null
+      },
+      "^HSI": {
+        "price": 21965.109375,
+        "changePercent": null
+      },
+      "^STOXX50E": {
+        "price": 6075.14990234375,
+        "changePercent": null
+      },
+      "^GDAXI": {
+        "price": 25358.3203125,
+        "changePercent": null
+      },
+      "^VIX": {
+        "price": 24.610000610351562,
+        "changePercent": null
+      },
+      "^VVIX": {
+        "price": 105.08999633789062,
+        "changePercent": null
+      },
+      "DX-Y.NYB": {
+        "price": 106.01599884033203,
+        "changePercent": null
+      },
+      "ES=F": {
+        "price": 6994.75,
+        "changePercent": 1.3878823017828672
+      },
+      "NQ=F": {
+        "price": 26270.0,
+        "changePercent": 2.025360700623337
+      },
+      "YM=F": {
+        "price": 48212.0,
+        "changePercent": 0.952739912473564
+      },
+      "NKD=F": {
+        "price": 58200.0,
+        "changePercent": 0.7007526602647288
+      },
+      "6E=F": {
+        "price": 1.0781999826431274,
+        "changePercent": -0.06488061557914844
+      },
+      "ZN=F": {
+        "price": 107.0625,
+        "changePercent": -0.11661807580174927
+      },
+      "GC=F": {
+        "price": 3699.199951171875,
+        "changePercent": -1.040639508523728
+      },
+      "CL=F": {
+        "price": 76.37000274658203,
+        "changePercent": 0.3811789018766425
+      },
+      "BTC=F": {
+        "price": 44610.0,
+        "changePercent": -1.7725421116371245
+      }
+    },
+    "treasury_rates": {
+      "date": "2026-12-15",
+      "month1": 4.3,
+      "month2": 4.39,
+      "month3": 4.39,
+      "month6": 4.58,
+      "year1": 4.67,
+      "year2": 4.67,
+      "year3": 4.66,
+      "year5": 4.66,
+      "year7": 4.73,
+      "year10": 4.84,
+      "year20": 5.27,
+      "year30": 5.24
+    },
+    "indicators": {
+      "cpi_index": {
+        "value": 337.196,
+        "date": "2026-11-01"
+      },
+      "inflation_expectation": {
+        "value": 2.07,
+        "date": "2026-12-15"
+      },
+      "fed_funds_rate": {
+        "value": 3.88,
+        "date": "2026-11-01"
+      },
+      "retail_sales": {
+        "value": 655299,
+        "date": "2026-10-01"
+      },
+      "durable_goods": {
+        "value": 346848,
+        "date": "2026-10-01"
+      },
+      "unemployment_rate": {
+        "value": 4,
+        "date": "2026-11-01"
+      },
+      "nonfarm_payroll": {
+        "value": 159209,
+        "date": "2026-11-01"
+      },
+      "initial_claims": {
+        "value": 193000,
+        "date": "2026-12-05"
+      },
+      "housing_starts": {
+        "value": 1309,
+        "date": "2026-10-01"
+      },
+      "real_gdp": {
+        "value": 24665.201,
+        "date": "2026-07-01"
+      }
+    },
+    "fred_indicators": {
+      "ppi": {
+        "value": 159.731,
+        "date": "2026-11-01"
+      },
+      "average_hourly_earnings": {
+        "value": 38.1,
+        "date": "2026-11-01"
+      },
+      "building_permits": {
+        "value": 1297.0,
+        "date": "2026-10-01"
+      },
+      "pce_price_index": {
+        "value": 132.703,
+        "date": "2026-10-01"
+      },
+      "core_pce_price_index": {
+        "value": 131.312,
+        "date": "2026-10-01"
+      }
+    },
+    "pmi": {
+      "ism_manufacturing_pmi": null,
+      "ism_services_pmi": null,
+      "sp_global_composite_pmi": null,
+      "sp_global_manufacturing_pmi": null,
+      "sp_global_services_pmi": null
+    },
+    "gdpnow": {
+      "value": 1.508,
+      "date": "2026-10-01",
+      "source": "FRED"
+    },
+    "calculated": {
+      "spread_2s10s_bps": 17,
+      "real_10y_rate": 2.77
+    }
   }
 ]
