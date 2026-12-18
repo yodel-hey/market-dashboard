@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-17T18:19:24.366305+00:00",
+  "generated_at": "2026-12-18T11:13:14.676513+00:00",
   "prices": {
     "SPY": {
-      "price": 717.3400268554688,
-      "changePercent": 3.0438844643066
+      "price": 719.1400146484375,
+      "changePercent": 3.302447666180186
     },
     "QQQ": {
-      "price": 664.8800048828125,
-      "changePercent": 4.059849491703264
+      "price": 667.3900146484375,
+      "changePercent": 4.452689156778886
     },
     "XLK": {
-      "price": 164.64500427246094,
-      "changePercent": 5.1775976325189434
+      "price": 165.47999572753906,
+      "changePercent": 5.711002187834005
     },
     "XLF": {
-      "price": 54.179901123046875,
-      "changePercent": 1.899384970623171
+      "price": 54.25,
+      "changePercent": 2.031224126852571
     },
     "XLE": {
-      "price": 58.6150016784668,
-      "changePercent": 2.4916997481659404
+      "price": 58.689998626708984,
+      "changePercent": 2.6228362231494566
     },
     "^GSPC": {
-      "price": 7181.91015625,
-      "changePercent": 2.980035729398675
+      "price": 7196.60009765625,
+      "changePercent": 3.190671988829172
     },
     "^NDX": {
-      "price": 27306.46484375,
-      "changePercent": 4.0140098793486265
+      "price": 27406.2890625,
+      "changePercent": 4.394253800876875
     },
     "^DJI": {
-      "price": 48895.69140625,
-      "changePercent": 2.043703375441157
+      "price": 48973.7890625,
+      "changePercent": 2.2066906211368686
     },
     "^N225": {
-      "price": 58033.109375,
-      "changePercent": null
+      "price": 60482.3515625,
+      "changePercent": 1.1986599291010522
     },
     "^HSI": {
-      "price": 21956.810546875,
-      "changePercent": null
+      "price": 22006.640625,
+      "changePercent": 0.612502742479623
     },
     "^STOXX50E": {
-      "price": 6051.27978515625,
-      "changePercent": 1.7240610855522283
+      "price": 6076.22021484375,
+      "changePercent": 0.41215132290988615
     },
     "^GDAXI": {
-      "price": 25175.509765625,
-      "changePercent": 1.4185851364700524
+      "price": 25304.9296875,
+      "changePercent": 0.5140707103047892
     },
     "^VIX": {
-      "price": 20.579999923706055,
-      "changePercent": -13.420279649240438
+      "price": 20.8799991607666,
+      "changePercent": 2.4533857732562945
     },
     "^VVIX": {
-      "price": 91.30999755859375,
-      "changePercent": -8.589450278787197
+      "price": 92.98999786376953,
+      "changePercent": -6.907599927960306
     },
     "DX-Y.NYB": {
-      "price": 106.18000030517578,
-      "changePercent": -0.4126828269288854
+      "price": 106.0780029296875,
+      "changePercent": 0.026402524397874962
     },
     "ES=F": {
-      "price": 7245.75,
-      "changePercent": 3.9226935350855174
+      "price": 7241.75,
+      "changePercent": 0.6322737536911586
     },
     "NQ=F": {
-      "price": 27583.5,
-      "changePercent": 5.084003200121909
+      "price": 27520.5,
+      "changePercent": 0.4920442200779603
     },
     "YM=F": {
-      "price": 49297.0,
-      "changePercent": 2.8392022696929238
+      "price": 49352.0,
+      "changePercent": 0.7800694302634266
     },
     "NKD=F": {
-      "price": 60990.0,
-      "changePercent": 3.4693358215285435
+      "price": 61040.0,
+      "changePercent": -0.31844533355107374
     },
     "6E=F": {
-      "price": 1.0752500295639038,
-      "changePercent": 0.6788455852322455
+      "price": 1.075850009918213,
+      "changePercent": 0.17691303732978308
     },
     "ZN=F": {
-      "price": 106.171875,
-      "changePercent": -0.6288388417665984
+      "price": 106.234375,
+      "changePercent": -0.13219741480611047
     },
     "GC=F": {
-      "price": 3732.800048828125,
-      "changePercent": 2.583269174965321
+      "price": 3671.5,
+      "changePercent": -1.6896078832068309
     },
     "CL=F": {
-      "price": 80.73999786376953,
-      "changePercent": 3.0635711489280477
+      "price": 79.95999908447266,
+      "changePercent": -1.9016108589559833
     },
     "BTC=F": {
-      "price": 46295.0,
-      "changePercent": 5.636052481460354
+      "price": 44595.0,
+      "changePercent": -3.264642082429501
     }
   },
   "treasury_rates": {
-    "date": "2026-12-16",
-    "month1": 4.3,
-    "month2": 4.4,
-    "month3": 4.39,
-    "month6": 4.58,
-    "year1": 4.69,
-    "year2": 4.71,
-    "year3": 4.7,
-    "year5": 4.73,
-    "year7": 4.8,
-    "year10": 4.9,
-    "year20": 5.33,
-    "year30": 5.3
+    "date": "2026-12-17",
+    "month1": 4.31,
+    "month2": 4.44,
+    "month3": 4.4,
+    "month6": 4.6,
+    "year1": 4.73,
+    "year2": 4.81,
+    "year3": 4.81,
+    "year5": 4.82,
+    "year7": 4.89,
+    "year10": 4.99,
+    "year20": 5.41,
+    "year30": 5.38
   },
   "indicators": {
     "cpi_index": {
@@ -119,8 +119,8 @@
       "date": "2026-11-01"
     },
     "inflation_expectation": {
-      "value": 2.09,
-      "date": "2026-12-16"
+      "value": 2.13,
+      "date": "2026-12-17"
     },
     "fed_funds_rate": {
       "value": 3.88,
@@ -190,11 +190,11 @@
     "source": "FRED"
   },
   "calculated": {
-    "spread_2s10s_bps": 19,
-    "real_10y_rate": 2.81
+    "spread_2s10s_bps": 18,
+    "real_10y_rate": 2.86
   },
   "_errors": [
-    "fmp_calendar: failed after 3 attempts - 402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/economic-calendar?from=2026-10-18&to=2026-12-17&apikey=1sl3QShloEyZsFLZrVplMtbH5zdMmLUx",
+    "fmp_calendar: failed after 3 attempts - 402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/economic-calendar?from=2026-10-19&to=2026-12-18&apikey=1sl3QShloEyZsFLZrVplMtbH5zdMmLUx",
     "gdpnow: FMP calendar had no value, falling back to FRED",
     "ism_manufacturing_pmi: FMP calendar had no value, falling back to Bigdata Research Agent",
     "bigdata_ism_manufacturing_pmi: FALLBACK IN USE - value comes from a research agent, not structured market data",
