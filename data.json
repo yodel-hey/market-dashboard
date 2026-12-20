@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:18:55.142783+00:00",
+  "generated_at": "2026-12-20T21:28:48.167010+00:00",
   "prices": {
     "SPY": {
       "price": 727.3900146484375,
@@ -94,8 +94,8 @@
       "changePercent": null
     },
     "BTC=F": {
-      "price": 46715.0,
-      "changePercent": 2.2657618213660244
+      "price": 46625.0,
+      "changePercent": 2.068739054290718
     }
   },
   "treasury_rates": {
