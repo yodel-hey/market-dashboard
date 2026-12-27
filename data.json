@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:26:07.745017+00:00",
+  "generated_at": "2026-12-27T21:24:32.813697+00:00",
   "prices": {
     "SPY": {
       "price": 740.22998046875,
@@ -62,27 +62,27 @@
       "changePercent": null
     },
     "ES=F": {
-      "price": 7494.25,
+      "price": 7490.25,
       "changePercent": null
     },
     "NQ=F": {
-      "price": 28272.5,
+      "price": 28246.5,
       "changePercent": null
     },
     "YM=F": {
-      "price": 50880.0,
+      "price": 50857.0,
       "changePercent": null
     },
     "NKD=F": {
-      "price": 61040.0,
+      "price": 60910.0,
       "changePercent": null
     },
     "6E=F": {
-      "price": 1.0744999647140503,
+      "price": 1.0743999481201172,
       "changePercent": null
     },
     "ZN=F": {
-      "price": 105.890625,
+      "price": 105.921875,
       "changePercent": null
     },
     "GC=F": {
@@ -94,8 +94,8 @@
       "changePercent": null
     },
     "BTC=F": {
-      "price": 49810.0,
-      "changePercent": 0.881012658227848
+      "price": 50080.0,
+      "changePercent": 1.4278481012658228
     }
   },
   "treasury_rates": {
