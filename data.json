@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-30T18:23:17.130577+00:00",
+  "generated_at": "2026-12-30T21:19:07.894125+00:00",
   "prices": {
     "SPY": {
-      "price": 729.85498046875,
-      "changePercent": -0.8712889147087868
+      "price": 729.739990234375,
+      "changePercent": -0.8869068580345532
     },
     "QQQ": {
-      "price": 669.1300048828125,
-      "changePercent": -0.8284867890433423
+      "price": 669.6300048828125,
+      "changePercent": -0.754381971976945
     },
     "XLK": {
-      "price": 165.19500732421875,
-      "changePercent": -0.6644592346731063
+      "price": 165.25,
+      "changePercent": -0.6313908794283175
     },
     "XLF": {
-      "price": 55.529998779296875,
-      "changePercent": -0.7861397745396055
+      "price": 55.43000030517578,
+      "changePercent": -0.9648041875110754
     },
     "XLE": {
-      "price": 62.63999938964844,
-      "changePercent": -0.7447333483721017
+      "price": 62.66999816894531,
+      "changePercent": -0.6971992349087047
     },
     "^GSPC": {
-      "price": 7329.31005859375,
-      "changePercent": -0.8668521194110326
+      "price": 7331.43994140625,
+      "changePercent": -0.8380442253347928
     },
     "^NDX": {
-      "price": 27523.25390625,
-      "changePercent": -0.837719972916667
+      "price": 27555.18359375,
+      "changePercent": -0.7226819536534985
     },
     "^DJI": {
-      "price": 50017.75,
-      "changePercent": -0.8684634436247403
+      "price": 49962.51171875,
+      "changePercent": -0.977941692787202
     },
     "^N225": {
       "price": 60755.80859375,
@@ -50,16 +50,16 @@
       "changePercent": 0.34506364440051357
     },
     "^VIX": {
-      "price": 16.709999084472656,
-      "changePercent": 7.459799868227355
+      "price": 16.860000610351562,
+      "changePercent": 8.424439894201642
     },
     "^VVIX": {
-      "price": 84.48999786376953,
-      "changePercent": 4.308639337987075
+      "price": 85.48999786376953,
+      "changePercent": 5.543207239221643
     },
     "DX-Y.NYB": {
-      "price": 106.947998046875,
-      "changePercent": 0.12920184574065344
+      "price": 106.98200225830078,
+      "changePercent": 0.16103801482878327
     },
     "ES=F": null,
     "NQ=F": null,
@@ -72,19 +72,19 @@
     "BTC=F": null
   },
   "treasury_rates": {
-    "date": "2026-12-29",
-    "month1": 4.34,
-    "month2": 4.45,
-    "month3": 4.47,
-    "month6": 4.63,
-    "year1": 4.75,
-    "year2": 4.85,
-    "year3": 4.86,
-    "year5": 4.89,
-    "year7": 4.97,
-    "year10": 5.07,
-    "year20": 5.49,
-    "year30": 5.46
+    "date": "2026-12-30",
+    "month1": 4.33,
+    "month2": 4.44,
+    "month3": 4.46,
+    "month6": 4.62,
+    "year1": 4.74,
+    "year2": 4.83,
+    "year3": 4.84,
+    "year5": 4.87,
+    "year7": 4.95,
+    "year10": 5.06,
+    "year20": 5.5,
+    "year30": 5.47
   },
   "indicators": {
     "cpi_index": {
@@ -163,8 +163,8 @@
     "source": "FRED"
   },
   "calculated": {
-    "spread_2s10s_bps": 22,
-    "real_10y_rate": 2.89
+    "spread_2s10s_bps": 23,
+    "real_10y_rate": 2.88
   },
   "_errors": [
     "yfinance_ES=F: no data returned",
